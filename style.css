@@ -1,0 +1,81 @@
+*{
+   background-color: darkblue;
+}
+
+h1{
+   font-size: 30px;
+   color: yellow;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   text-align: center;
+}
+
+
+.justify_values{
+   width: 300px;
+   height: 300px;
+   border: yellow 1px solid;
+   margin-left :600px;
+   margin-top:-150px ;
+   display: flex;
+}
+
+
+.square{
+   width: 50px;
+   height: 50px;
+   background-color: yellow;
+   margin: 10px;
+   margin-top: 100px;
+}
+
+
+.start{
+   justify-content: start;
+}
+
+
+.end{
+   justify-content: end;
+}
+
+
+.center{
+   justify-content: center;
+}
+
+
+.space-between{
+   justify-content: space-between;
+}
+
+
+.space-around{
+   justify-content: space-around;
+}
+
+
+.space-evenly{
+   justify-content: space-evenly;
+}
+
+
+.header-hr{
+   border: 3px yellow dotted;
+
+}
+
+
+hr{
+   border: 2px yellow solid;
+}
+
+
+span{
+   display: inline-block;
+   margin-top: 140px;
+   margin-left: 200px;
+   font-size: 25px;
+   font-weight: bold;
+   color: yellow;
+   font-family: sans-serif;
+}
